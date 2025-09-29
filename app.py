@@ -14,7 +14,7 @@ app.static("/static", "./static")
 @app.get("/")
 async def hello(_request):
     """Renders the main page."""
-    message = "It's running!"
+    message = "It's 2 running!"
 
     # Get Cloud Run environment variables.
     service = os.environ.get("K_SERVICE", "Unknown service")
